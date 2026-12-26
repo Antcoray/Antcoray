@@ -2,5 +2,5 @@
 
 ### Currently on the third year of getting my bachelor's at CS
 
-### Looking for an internship to sharpen my skills at commercial projects
+### Looking for an internship to sharpen my skills on commercial projects
 
