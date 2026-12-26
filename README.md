@@ -1,4 +1,4 @@
-### I'm an aspiring Go developer
+### I'm a Go developer
 
 ### Currently in the third year of getting my bachelor's in CS
 
