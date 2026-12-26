@@ -1,4 +1,4 @@
 ### I'm an aspiring Go developer
 
-### Currently a third-year CS student looking for an internship to sharpen my skills on commercial projects
+### Currently on the third year of getting my bachelor's at CS and looking for an internship to sharpen my skills on commercial projects
 
